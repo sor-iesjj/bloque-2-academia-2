@@ -135,7 +135,7 @@
 > Y en este apartado el requisito es serio: **las dos averías tocan lo que sostiene el dominio entero.**
 
 > [!warning] 🖥️ Ninguna de las dos te deja fuera del servidor
-> Entras con tu usuario local, que no depende del dominio, y por **dirección**, no por nombre. Es lo mismo que viste en la Fase 4 del Bloque 2: **entraste por una IP**, y por eso podías arreglar un DNS roto.
+> Entras con tu usuario local, que no depende del dominio, y por **dirección**, no por nombre. Es lo mismo que viste en el **Bloque 2 · Fase 4**: **entraste por una IP**, y por eso podías arreglar un DNS roto.
 
 ---
 

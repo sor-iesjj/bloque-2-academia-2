@@ -34,7 +34,7 @@
 > [!question] 🤔 La decisión de diseño de este apartado
 > El cliente te ha dado el problema y no la solución: *"que los vídeos de los chavales no me dejen sin sitio para los recibos"*.
 >
-> **¿Cómo consigues que un espacio que se descontrola no se lleve por delante a los demás?** Piénsalo antes de leer nada. La respuesta la tienes en la Fase 6 del Bloque 2 y no es "poner una cuota por usuario": es más sencillo y más contundente.
+> **¿Cómo consigues que un espacio que se descontrola no se lleve por delante a los demás?** Piénsalo antes de leer nada. La respuesta la tienes en el **Bloque 2 · Fase 6** y no es "poner una cuota por usuario": es más sencillo y más contundente.
 
 ---
 
@@ -57,14 +57,14 @@
 - [ ] En `entregas`, **nadie puede borrar lo que ha dejado otro**.
 
 > [!warning] ⚠️ Los dos últimos puntos son mecanismos concretos, no buenas intenciones
-> No se consiguen "teniendo cuidado". Hay **dos bits de permisos** que hacen exactamente esas dos cosas, los usaste los dos en la Fase 6 del Bloque 2 y hoy tienes que decidir tú **cuál va en cada sitio**.
+> No se consiguen "teniendo cuidado". Hay **dos bits de permisos** que hacen exactamente esas dos cosas, los usaste los dos en el **Bloque 2 · Fase 6** y hoy tienes que decidir tú **cuál va en cada sitio**.
 >
 > Si no te acuerdas de cómo se llaman: uno hace que el grupo se herede, el otro hace que solo el dueño pueda borrar. **Los dos son el cuarto dígito.**
 
 > [!danger] 🛑 El error nº1 de este apartado: dar permisos y montar después
 > Si creas una carpeta, la configuras, y **después** montas un disco encima, todo tu trabajo desaparece de la vista. No se borra: se queda **debajo**, tapado, esperando a que alguien desmonte.
 >
-> Es el fallo más desconcertante de la Fase 6 del Bloque 2 y aquí lo tienes servido, porque las carpetas personales de los alumnos van dentro de un punto de montaje.
+> Es el fallo más desconcertante de el **Bloque 2 · Fase 6** y aquí lo tienes servido, porque las carpetas personales de los alumnos van dentro de un punto de montaje.
 >
 > **Piensa el orden antes de empezar.** Primero se monta, luego se llena.
 
@@ -136,12 +136,12 @@
 > [!danger] 🛑 La 2 tiene un riesgo real y por eso se hace ahora
 > El fichero que hace que los discos se monten solos es **de los poquísimos de Linux donde una errata impide arrancar el sistema**. Si te has equivocado, la máquina no arranca y se queda en modo emergencia.
 >
-> Hay una forma de **ensayar el arranque sin arrancar**. La usaste en la Fase 6 del Bloque 2 y hoy es tuya acordarte. **Si no la usas y reinicias a ciegas, es cuestión de suerte** — y tienes una instantánea que probablemente no cubra este trozo.
+> Hay una forma de **ensayar el arranque sin arrancar**. La usaste en el **Bloque 2 · Fase 6** y hoy es tuya acordarte. **Si no la usas y reinicias a ciegas, es cuestión de suerte** — y tienes una instantánea que probablemente no cubra este trozo.
 
 > [!tip] 💡 Las pruebas 5 y 6 son las buenas
-> Las cuatro primeras miran **cómo está configurado**. Estas dos miran **qué hace**. Un permiso escrito y un permiso que funciona no son lo mismo — es la idea que arrastras desde la Fase 7 del Bloque 2.
+> Las cuatro primeras miran **cómo está configurado**. Estas dos miran **qué hace**. Un permiso escrito y un permiso que funciona no son lo mismo — es la idea que arrastras desde el **Bloque 2 · Fase 7**.
 >
-> Para la 6 necesitas actuar **como dos personas distintas**. Se puede hacer desde el servidor sin tocar Windows: en la Fase 6 del Bloque 2 lo hiciste.
+> Para la 6 necesitas actuar **como dos personas distintas**. Se puede hacer desde el servidor sin tocar Windows: en el **Bloque 2 · Fase 6** lo hiciste.
 
 > [!example] 🤖 Y después, el verificador
 > ```bash
@@ -199,7 +199,7 @@
 **Lo que tienes que hacer tú:** provocar el fallo, **detectarlo con el ensayo**, interpretar el mensaje exacto que sale y repararlo. En el vídeo tiene que oírse la diferencia entre un aviso y un error: **el fichero produce los dos tipos** según qué le hagas.
 
 > [!success] 🎯 Lo que se te evalúa aquí
-> El reflejo del validador. **Antes de reiniciar un servicio o una máquina por un fichero que acabas de tocar, se valida.** Lo viste con el montaje en la Fase 6 del Bloque 2 y con la configuración de Samba en la Fase 7 del Bloque 2, y lo vas a ver toda tu vida profesional con otros nombres.
+> El reflejo del validador. **Antes de reiniciar un servicio o una máquina por un fichero que acabas de tocar, se valida.** Lo viste con el montaje en el **Bloque 2 · Fase 6** y con la configuración de Samba en el **Bloque 2 · Fase 7**, y lo vas a ver toda tu vida profesional con otros nombres.
 >
 > **Un sistema que arranca bien hoy no demuestra que su configuración de arranque sea válida.** Solo que todavía no la ha vuelto a leer.
 

@@ -117,7 +117,7 @@ Y lo mismo con `Fase 2`, `Fase 3`, `Fase 4`, `Fase 5`, `Fase 6` y `Fase 7`: **si
 > [!tip] 💡 Qué se espera que digas en el vídeo de implementación
 > No narres los comandos: **eso ya se ve en pantalla**. Lo que no se ve es lo que estás pensando.
 >
-> - *"Voy a hacerlo así porque en la Fase 6 del Bloque 2 aprendí que…"*
+> - *"Voy a hacerlo así porque en el **Bloque 2 · Fase 6** aprendí que…"*
 > - *"Podría hacerlo de esta otra forma, pero descarto porque…"*
 > - *"Esto me ha fallado, y creo que es por…"*
 >
@@ -140,7 +140,7 @@ Y lo mismo con `Fase 2`, `Fase 3`, `Fase 4`, `Fase 5`, `Fase 6` y `Fase 7`: **si
 > | Fase 6 | [[Fase_8.1_Que_Se_Evalua]] | `RA.02` · `RA.04` · `RA.06` |
 > | Fase 7 | [[Auditoria_Final.1_Que_Se_Evalua]] | `RA.05` · `RA.06` |
 >
-> **El detalle de cada criterio está en la fase enlazada.** Aquí no se repite: si quieres saber qué te miran en la Fase 5, se mira lo mismo que en la Fase 7 del Bloque 2 — con la diferencia de que ahora nadie te dice cómo.
+> **El detalle de cada criterio está en la fase enlazada.** Aquí no se repite: si quieres saber qué te miran en la Fase 5, se mira lo mismo que en el **Bloque 2 · Fase 7** — con la diferencia de que ahora nadie te dice cómo.
 
 ---
 

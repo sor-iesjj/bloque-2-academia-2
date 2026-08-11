@@ -94,7 +94,7 @@
 > - **La hora.** La autenticación del dominio **rechaza cualquier cosa con más de cinco minutos de desfase**. Y una máquina virtual que ha estado pausada tiene el reloj parado en el día que la pausaste.
 > - **La red.** Que las dos máquinas estén en el mismo sitio y se vean.
 >
-> Los tres los sufriste en la Fase 8 del Bloque 2. **Compruébalos antes de intentar la unión**, no después de tres intentos fallidos.
+> Los tres los sufriste en el **Bloque 2 · Fase 8**. **Compruébalos antes de intentar la unión**, no después de tres intentos fallidos.
 
 > [!danger] 🛑 Si la Fase 2 quedó mal, hoy te enteras
 > Aquí es donde aparece *"no se encuentra el dominio"* si el servicio se anunció por la tarjeta equivocada. **No es un problema de Windows.** Si te pasa, el diagnóstico empieza en el servidor.

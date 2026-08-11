@@ -54,12 +54,12 @@
 >
 > Y en el **Fase 5**, cuando des permisos al grupo `4002`, esos permisos **no alcanzarán a nadie** — y el error que verás allí hablará de accesos denegados, no de esta línea.
 >
-> **En Unix una persona no es su nombre: es su número.** Lo aprendiste en la Fase 5 del Bloque 2 y hoy no hay nadie recordándotelo en cada comando.
+> **En Unix una persona no es su nombre: es su número.** Lo aprendiste en el **Bloque 2 · Fase 5** y hoy no hay nadie recordándotelo en cada comando.
 
 > [!warning] ⚠️ Hay una pieza sin la cual esto parece funcionar y no funciona
 > Puedes acabar con las once cuentas creadas, listadas correctamente por las herramientas del dominio, **y que el sistema de ficheros del servidor no sepa quiénes son**.
 >
-> Son **dos mundos distintos** conviviendo en la misma máquina, y hay que decirle a uno que le pregunte al otro. Si no te suena de qué hablo, vuelve a la Fase 5 del Bloque 2: está en el primer paso, y es el que menos se recuerda.
+> Son **dos mundos distintos** conviviendo en la misma máquina, y hay que decirle a uno que le pregunte al otro. Si no te suena de qué hablo, vuelve a el **Bloque 2 · Fase 5**: está en el primer paso, y es el que menos se recuerda.
 >
 > **Cómo detectarlo:** busca una comprobación que no use las herramientas del dominio, sino las del sistema. Si el dominio ve a `hugo.marti` y el sistema no, tienes exactamente este problema.
 
@@ -118,8 +118,8 @@
 | 5 | Que **nadie tiene un número repetido** | Dos personas con el mismo número no dan ningún error |
 | 6 | Que todo sigue igual **después de reiniciar** | Ya sabes por qué |
 
-> [!tip] 💡 La 2 y la 5 piden lo mismo que en la Fase 5 del Bloque 2: una herramienta, no un vistazo
-> Once personas se comprueban a ojo. Ciento veinte, no. **Escribe algo que las compruebe todas de una vez** y enséñalo funcionando: eso es exactamente lo que hacía el bucle de auditoría de la Fase 5 del Bloque 2, y aquí lo tienes que sacar tú.
+> [!tip] 💡 La 2 y la 5 piden lo mismo que en el **Bloque 2 · Fase 5**: una herramienta, no un vistazo
+> Once personas se comprueban a ojo. Ciento veinte, no. **Escribe algo que las compruebe todas de una vez** y enséñalo funcionando: eso es exactamente lo que hacía el bucle de auditoría de el **Bloque 2 · Fase 5**, y aquí lo tienes que sacar tú.
 >
 > No hace falta que sea elegante. Hace falta que si mañana hay 120 alumnos, siga valiendo.
 

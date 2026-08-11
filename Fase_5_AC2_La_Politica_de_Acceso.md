@@ -71,7 +71,7 @@
 > [!warning] ⚠️ Los permisos clásicos no llegan, y tienes que decir por qué en el vídeo
 > Una carpeta clásica de Unix tiene **un dueño y un grupo**. Punto. En cuanto necesitas que **dos colectivos distintos** tengan **niveles distintos** sobre la misma carpeta —y aquí lo necesitas en varias— se te acaba la herramienta.
 >
-> Lo que la sustituye lo montaste en la Fase 7 del Bloque 2. **Y lleva una trampa fina que anula permisos sin borrarlos**: si no la conoces, vas a ver un permiso escrito, correcto y que no funciona.
+> Lo que la sustituye lo montaste en el **Bloque 2 · Fase 7**. **Y lleva una trampa fina que anula permisos sin borrarlos**: si no la conoces, vas a ver un permiso escrito, correcto y que no funciona.
 
 > [!danger] 🛑 `entregas` es el punto difícil del apartado. Piénsalo despacio
 > "Depositar sin poder listar" **no es un permiso normal**. Un alumno tiene que poder **crear** un fichero dentro y **no poder ver** qué más hay.
@@ -231,7 +231,7 @@ SOR/Bloque_2/Proyecto_Academia/Fase 5/  B2-AC2-F5-la-politica-de-acceso.ova
 
 > [!danger] 🛑 ANTES DE NADA: comprueba que tienes el `.ova` y que pesa lo que debe
 > ```
-> ls -lh <tu_disco>/SOR/Academia/Fase 5/
+> ls -lh <tu_disco>/SOR/Bloque_2/Proyecto_Academia/Fase 5/
 > ```
 > **Si ese fichero no está o pesa 0, PARA AQUÍ y no borres nada.** Estás a punto de destruir la única copia que te queda.
 >

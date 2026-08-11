@@ -259,8 +259,8 @@ CLAVE        Acad3mia.2026   (todas las cuentas, incluida la de administración)
 
 DHCP         Servidor ISC DHCP en srv-academia, con reservas por MAC.
              DDNS activo: las concesiones se registran en el DNS del dominio.
-             PRERREQUISITO: BoochanV1_DHCP completado (el servidor DHCP ya
-             está montado y funcionando).
+             PRERREQUISITO: BoochanV1_DHCP completado (ya sabes montar
+             un servidor ISC DHCP; el de la academia lo montas en la Fase 1).
 ```
 
 > [!important] 🔴 La novedad de este proyecto: DHCP en lugar de IP fija

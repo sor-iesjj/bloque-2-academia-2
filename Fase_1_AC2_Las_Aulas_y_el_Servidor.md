@@ -75,7 +75,7 @@
 >
 > Ve a tus apuntes de entonces: no a copiar los comandos —los valores son otros— sino a recordar **qué ficheros se tocan y qué comprueba cada cosa**. La red es `172.20.10.0/24`, no `10.10.10.0/24`; el dominio es `ACADEMIA.LOCAL`, no `BOOCHANLAB.LOCAL`.
 >
-> Si en la Fase 1 del Bloque 2 apuntaste por qué el fichero de red llevaba esa indentación y no otra, hoy tardas veinte minutos. Si no, hoy te toca volver a aprenderlo. **Así funciona un cuaderno de trabajo.**
+> Si en el **Bloque 2 · Fase 1** apuntaste por qué el fichero de red llevaba esa indentación y no otra, hoy tardas veinte minutos. Si no, hoy te toca volver a aprenderlo. **Así funciona un cuaderno de trabajo.**
 
 > [!question] 🤔 Para decir en voz alta en el vídeo
 > 1. El cliente ha dicho *"un ordenador que sea el que manda"*. **¿Manda en qué, exactamente?** Todavía no has instalado nada que mande sobre nadie. Explica qué le falta a esta máquina para ser lo que él imagina — y en qué apartado se lo vas a poner.
@@ -122,7 +122,7 @@
 > ```
 > *(Del `less` se sale con `q`.)*
 >
-> **Léelo antes de ejecutarlo.** Es un script descargado de internet que vas a lanzar como `root`: esa costumbre la cogiste en la Fase 4 del Bloque 2 y no se pierde porque hoy tengas prisa.
+> **Léelo antes de ejecutarlo.** Es un script descargado de internet que vas a lanzar como `root`: esa costumbre la cogiste en el **Bloque 2 · Fase 4** y no se pierde porque hoy tengas prisa.
 >
 > Y ojo: **este verificador no te da el arreglo.** Te dice qué está mal. El cómo es tuyo.
 
@@ -180,7 +180,7 @@
 > [!success] 🎯 Lo que se te evalúa aquí
 > Que no confundas capas. Una máquina que responde al `ping` puede tener todos sus servicios caídos. Y —esto es lo que sorprende— **un puerto puede seguir figurando como accesible sin que haya nadie escuchando detrás.**
 >
-> Es el mismo aprendizaje de la Fase 1 del Bloque 2, y aquí lo tienes que reconocer **sin que nadie te lo señale**.
+> Es el mismo aprendizaje de el **Bloque 2 · Fase 1**, y aquí lo tienes que reconocer **sin que nadie te lo señale**.
 
 ---
 

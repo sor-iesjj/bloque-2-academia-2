@@ -256,7 +256,7 @@ SOR/Bloque_2/Proyecto_Academia/FINAL/
 - [ ] El verificador completo, **del `A` al `G`**, en verde, con su informe subido.
 - [ ] La **documentación de entrega** en el repositorio, **con el apartado de DHCP**.
 - [ ] Instantáneas y copias `.ova` de los siete apartados, en la estructura acordada.
-- [ ] Las **15 averías** hechas, predichas antes y reparadas después.
+- [ ] Las **16 averías** hechas, predichas antes y reparadas después.
 
 ---
 
