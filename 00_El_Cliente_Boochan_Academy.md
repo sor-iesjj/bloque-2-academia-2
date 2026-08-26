@@ -259,7 +259,7 @@ CLAVE        Acad3mia.2026   (todas las cuentas, incluida la de administración)
 
 DHCP         Servidor ISC DHCP en srv-academia, con reservas por MAC.
              DDNS activo: las concesiones se registran en el DNS del dominio.
-             PRERREQUISITO: BoochanV1_DHCP completado (ya sabes montar
+             PRERREQUISITO: Mejora DHCP · ISC completado (ya sabes montar
              un servidor ISC DHCP; el de la academia lo montas en la Fase 1).
 ```
 
@@ -268,7 +268,7 @@ DHCP         Servidor ISC DHCP en srv-academia, con reservas por MAC.
 >
 > Esto añade complejidad: **el servidor DHCP ya tiene que estar funcionando antes de empezar**, configurado con las reservas por MAC de los dos clientes. Y el DDNS tiene que registrar a los clientes en el DNS del dominio para que lleguen a los recursos compartidos **por nombre**.
 >
-> **El material de referencia es BoochanV1_DHCP.** Lo terminaste antes de empezar este proyecto y sus fases son tu guía para todo lo relacionado con el servidor ISC, las reservas y el DDNS.
+> **El material de referencia es Mejora DHCP · ISC.** Lo terminaste antes de empezar este proyecto y sus fases son tu guía para todo lo relacionado con el servidor ISC, las reservas y el DDNS.
 
 > [!warning] ⚠️ Dos clientes, cinco aulas
 > Montas **dos** equipos Windows: uno hace de equipo de aula y otro de equipo de profesor. Con eso se demuestran las nueve pruebas del punto 8.
@@ -290,6 +290,6 @@ DHCP         Servidor ISC DHCP en srv-academia, con reservas por MAC.
 > - **Una matriz de permisos con su porqué.** Cada casilla se defiende con una frase; si no sabes defenderla, todavía no la has entendido.
 > - **Dos ideas que se repiten:** que denegar y ocultar son cosas distintas, y que los permisos no son un escalafón sino un reparto de necesidades.
 > - **Los datos técnicos cerrados**, que son distintos de los de las fases **a propósito** — y con DHCP con reserva en lugar de IP fija.
-> - **Un prerrequisito nuevo:** BoochanV1_DHCP terminado. Sin él, el servidor DHCP no está montado y este proyecto no arranca.
+> - **Un prerrequisito nuevo:** Mejora DHCP · ISC terminado. Sin él, el servidor DHCP no está montado y este proyecto no arranca.
 >
 > **Siguiente:** [[02_Indice_Proyecto]] — el índice del encargo, apartado por apartado.

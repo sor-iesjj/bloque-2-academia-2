@@ -14,7 +14,7 @@ Un **servidor** y **dos puestos de aula** para Boochan Academy.
 
 **Desde cero significa desde cero:** no reutilizas el servidor de Boochan. Empiezas con **una ISO y una máquina virtual vacía**, igual que si te llamaran de una empresa mañana.
 
-**Pero hay una diferencia con el otro proyecto:** el servidor DHCP **ya lo tienes montado**. El material de BoochanV1_DHCP es tu referencia para que el servidor reparta las IPs y el DDNS registre los nombres.
+**Pero hay una diferencia con el otro proyecto:** el servidor DHCP **ya lo tienes montado**. El material de Mejora DHCP · ISC es tu referencia para que el servidor reparta las IPs y el DDNS registre los nombres.
 
 ```
           Lo que vas a construir
@@ -48,7 +48,7 @@ Un **servidor** y **dos puestos de aula** para Boochan Academy.
 - [ ] **La ISO de Windows 11**
 - [ ] **Tu SSD externo** de 1-2 TB, con espacio libre
 - [ ] **Tus apuntes del Bloque 2**, las ocho fases, a mano
-- [ ] **🔴 BoochanV1_DHCP terminado** — las fases DHCP del servidor y del cliente, con el ISC funcionando y las reservas configuradas
+- [ ] **🔴 Mejora DHCP · ISC terminado** — las fases DHCP del servidor y del cliente, con el ISC funcionando y las reservas configuradas
 - [ ] **Este material**, descargado *(paso 2)*
 
 > [!info] 💾 Sobre el disco y las máquinas
@@ -161,11 +161,11 @@ Vas a subir **21 vídeos**: tres por cada uno de los siete apartados — impleme
 ## ✅ **CHECKLIST — no abras la Fase 1 sin esto**
 
 - [ ] Las **ocho fases del Bloque 2** y la **Auditoría Final**, terminadas.
-- [ ] 🔴 **BoochanV1_DHCP terminado** (servidor ISC DHCP funcionando, reservas por MAC configuradas, DDNS activo).
+- [ ] 🔴 **Mejora DHCP · ISC terminado** (servidor ISC DHCP funcionando, reservas por MAC configuradas, DDNS activo).
 - [ ] Las **dos ISO** preparadas *(Ubuntu Server y Windows 11)*.
 - [ ] El **SSD externo** conectado y con sitio.
 - [ ] Mi copia de `bloque-2-academia-2` **clonada como `B2_Academia_2`**.
-- [ ] Mis apuntes de las ocho fases y de BoochanV1_DHCP, **a mano**.
+- [ ] Mis apuntes de las ocho fases y de Mejora DHCP · ISC, **a mano**.
 - [ ] El `.gitignore` **excluye los `.ova`**.
 - [ ] **Prueba de entrega hecha** y comprobada en GitHub.
 - [ ] Playlist **`B2_Academia_2`** creada.
@@ -176,6 +176,6 @@ Vas a subir **21 vídeos**: tres por cada uno de los siete apartados — impleme
 > [!summary] 🎓 Lo que empieza aquí
 > Hasta ahora te he dicho **qué teclear**. A partir de la Fase 1, te digo **qué necesita el cliente** — y cómo se resuelve lo decides tú.
 >
-> Tienes ocho fases de trabajo hecho, más las fases DHCP de BoochanV1, y unos apuntes que escribiste tú. **Hoy se ve si sirven de algo.**
+> Tienes ocho fases de trabajo hecho, más las fases DHCP de la Mejora, y unos apuntes que escribiste tú. **Hoy se ve si sirven de algo.**
 >
 > **Siguiente:** [[02_Indice_Proyecto]] — cómo está organizado el encargo.

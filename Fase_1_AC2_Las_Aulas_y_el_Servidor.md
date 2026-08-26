@@ -35,9 +35,9 @@
 > **"Lo he cambiado" no es lo mismo que "se quedará cambiado".** Piensa cómo vas a demostrar la segunda cosa, porque es la que compró el cliente.
 
 > [!important] 🔴 Este proyecto añade DHCP al servidor
-> No solo montas el servidor base: montas también **el servidor ISC DHCP** encima, igual que en BoochanV1_DHCP. Las IPs `.20` y `.21` las reparte el servidor por reserva MAC, y el DDNS las registra en el DNS del dominio.
+> No solo montas el servidor base: montas también **el servidor ISC DHCP** encima, igual que en Mejora DHCP · ISC. Las IPs `.20` y `.21` las reparte el servidor por reserva MAC, y el DDNS las registra en el DNS del dominio.
 >
-> **El material de BoochanV1_DHCP es tu referencia.** Los pasos de instalación, la configuración de `dhcpd.conf`, las reservas por MAC y el DDNS con TSIG están documentados allí. No los copias — los adaptas a la red `172.20.10.0/24`.
+> **El material de Mejora DHCP · ISC es tu referencia.** Los pasos de instalación, la configuración de `dhcpd.conf`, las reservas por MAC y el DDNS con TSIG están documentados allí. No los copias — los adaptas a la red `172.20.10.0/24`.
 
 ---
 
@@ -46,7 +46,7 @@
 > [!example] 🎬 Antes de empezar
 > 1. Léete el apartado entero, hasta el final. **Incluidas las averías**: saber qué vas a romper luego cambia cómo lo montas ahora.
 > 2. Ten a mano [[00_El_Cliente_Boochan_Academy]] con los datos técnicos del punto 9.
-> 3. Ten a mano tu material de **BoochanV1_DHCP** — lo vas a necesitar para montar el servidor DHCP.
+> 3. Ten a mano tu material de **Mejora DHCP · ISC** — lo vas a necesitar para montar el servidor DHCP.
 > 4. OBS listo, pantalla y micro comprobados.
 > 5. **Arranca la grabación e identifícate** — GitHub, Teams o tu correo `@alu.edu.gva.es` en pantalla.
 
@@ -68,10 +68,10 @@
 >
 > **2. Los recursos de la máquina.** RAM, disco y CPU. Nadie te va a dar los números: sácalos de lo que sabes que va a correr ahí. **Un servidor mal dimensionado no falla el primer día: falla el día que hay gente usándolo.**
 >
-> **3. El direccionamiento DHCP.** El rango dinámico, los tiempos de concesión y la reserva. **Justifica cada número que pongas en `dhcpd.conf`** — igual que hiciste en BoochanV1_DHCP, pero con los datos de la academia.
+> **3. El direccionamiento DHCP.** El rango dinámico, los tiempos de concesión y la reserva. **Justifica cada número que pongas en `dhcpd.conf`** — igual que hiciste en Mejora DHCP · ISC, pero con los datos de la academia.
 
 > [!tip] 💡 De dónde sacas esto sin que te lo cuenten
-> Todo lo del servidor base lo hiciste en las **Fases 1 y 2**. Lo del DHCP, en **BoochanV1_DHCP**.
+> Todo lo del servidor base lo hiciste en las **Fases 1 y 2**. Lo del DHCP, en **Mejora DHCP · ISC**.
 >
 > Ve a tus apuntes de entonces: no a copiar los comandos —los valores son otros— sino a recordar **qué ficheros se tocan y qué comprueba cada cosa**. La red es `172.20.10.0/24`, no `10.10.10.0/24`; el dominio es `ACADEMIA.LOCAL`, no `BOOCHANLAB.LOCAL`.
 >
@@ -105,7 +105,7 @@
 | 10 | 🔴 Que el DDNS está configurado | La clave existe, la zona está declarada, y Samba acepta actualizaciones |
 
 > [!warning] ⚠️ La 7 no es paranoia mía
-> En BoochanV1_DHCP ya viste esto: el DHCP escuchando en todas las interfaces es un servidor repartiendo direcciones a la red del instituto. **El `ss -ulpn` no se mira de pasada: se lee la IP que sale a la izquierda.**
+> En Mejora DHCP · ISC ya viste esto: el DHCP escuchando en todas las interfaces es un servidor repartiendo direcciones a la red del instituto. **El `ss -ulpn` no se mira de pasada: se lee la IP que sale a la izquierda.**
 
 > [!tip] 💡 Cómo se enseña una prueba en el vídeo
 > Antes de teclear: *"voy a comprobar que la dirección sobrevive al reinicio, y para eso voy a…"*. Después: *"ha salido esto, y significa esto"*.

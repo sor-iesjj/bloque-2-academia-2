@@ -11,13 +11,13 @@ Siete fases, desde la reunión con el cliente hasta la entrega: servidor con DHC
 **No es un guion.** En el Bloque 2 se te decía qué teclear; aquí se te dice **qué necesita el cliente**, y el cómo lo eliges tú y lo justificas.
 
 > [!important] 🔴 ¿En qué se diferencia de la Academia 1?
-> En la Academia 1 los equipos de aula llevaban **IP fija** puesta a mano. Aquí la reciben por **DHCP con reserva**, igual que montaste en la mejora `BoochanV1_DHCP`. El servidor tiene instalado **ISC DHCP** y las IPs `.20` y `.21` las reparte por reserva de MAC, con **DDNS** para que los nombres de los clientes aparezcan en el DNS automáticamente.
+> En la Academia 1 los equipos de aula llevaban **IP fija** puesta a mano. Aquí la reciben por **DHCP con reserva**, igual que montaste en la mejora `Mejora DHCP · ISC`. El servidor tiene instalado **ISC DHCP** y las IPs `.20` y `.21` las reparte por reserva de MAC, con **DDNS** para que los nombres de los clientes aparezcan en el DNS automáticamente.
 
 ---
 
 ## ⚠️ Antes de empezar
 
-**Este proyecto exige `BoochanV1_DHCP` terminado** — la mejora del servidor DHCP sobre el Bloque 2 completo. No es un repaso: es aplicar lo mismo a un escenario distinto, **desde cero y con otra máquina virtual**.
+**Este proyecto exige `Mejora DHCP · ISC` terminado** — la mejora del servidor DHCP sobre el Bloque 2 completo. No es un repaso: es aplicar lo mismo a un escenario distinto, **desde cero y con otra máquina virtual**.
 
 Léete **[01_ANTES_DE_EMPEZAR.md](01_ANTES_DE_EMPEZAR.md)** antes de tocar nada.
 

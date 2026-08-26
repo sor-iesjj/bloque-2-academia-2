@@ -29,7 +29,7 @@
 > [!info] 🎓 Por qué el endurecimiento se hace AHORA y no al principio
 > Porque **un servidor se cierra cuando está terminado, no a mitad de obra**. Si cierras puertos mientras todavía estás montando, te pasas el proyecto peleándote con tu propio cortafuegos y sin saber si el problema es él o tú.
 >
-> Es exactamente el orden de la [[Auditoria_Final]] del bloque: primero *"todo funciona"*, después *"solo funciona lo que debe"*.
+> Es exactamente el orden de la [Auditoría Final del Bloque 2](https://github.com/sor-iesjj/bloque-2-ubuntu-local/blob/main/Fases/Auditoria_Final.md) del bloque: primero *"todo funciona"*, después *"solo funciona lo que debe"*.
 
 > [!warning] 🔴 Y hoy tienes más servicios que cerrar que en la Academia 1
 > Tu servidor no solo tiene el dominio y los ficheros compartidos: también tiene **un servidor DHCP y un DDNS** escuchando. Un cortafuegos mal pensado puede dejar a las aulas sin IP o al DNS sin registros, y ninguno de los dos fallos se nota hasta que alguien enciende un cliente nuevo.
